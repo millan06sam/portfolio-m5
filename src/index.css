@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-paper: #f8fbff;
+  --color-blueprint: #0b3d91;
+  --color-blueprint-deep: #082c6b;
+  --color-marker: #b45309;
+  --color-marker-light: #fcd34d;
+
+  --font-display: "IBM Plex Mono", monospace;
+
+  --spacing-section: 5rem;
+  --spacing-grid: 1.5rem;
+}
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(#0b3d9114 1px, transparent 1px),
+    linear-gradient(90deg, #0b3d9114 1px, transparent 1px);
+  background-size: var(--spacing-grid) var(--spacing-grid);
+}
+
+@utility bg-grid-dark {
+  background-image:
+    linear-gradient(#ffffff1f 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff1f 1px, transparent 1px);
+}
