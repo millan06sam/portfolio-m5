@@ -9,7 +9,7 @@ export default function Hero() {
       id="top"
       className="mx-auto flex max-w-6xl flex-col gap-10 px-6 py-section md:flex-row md:items-center md:justify-between"
     >
-      <div className="max-w-xl">
+      <div className="max-w-xl motion-safe:animate-fade-up">
         <p className="font-display text-sm text-marker dark:text-marker-light">
           PORTFOLIO
         </p>
@@ -36,7 +36,7 @@ export default function Hero() {
         </div>
       </div>
 
-      <dl className="w-full border-x-2 border-t-2 border-blueprint bg-paper text-sm md:max-w-sm dark:border-paper dark:bg-blueprint-deep">
+      <dl className="w-full motion-safe:animate-fade-up-late border-x-2 border-t-2 border-blueprint bg-paper text-sm md:max-w-sm dark:border-paper dark:bg-blueprint-deep">
         {details.map((item) => (
           <div
             key={item.label}
