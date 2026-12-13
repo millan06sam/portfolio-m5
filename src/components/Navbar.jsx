@@ -7,16 +7,20 @@ const links = [
 ];
 
 export default function Navbar() {
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(
+    document.documentElement.classList.contains("dark")
+  );
 
   function toggleTheme() {
-    document.documentElement.classList.toggle("dark");
-    setIsDark(!isDark);
+    const nextIsDark = !isDark;
+    document.documentElement.classList.toggle("dark", nextIsDark);
+    localStorage.setItem("theme", nextIsDark ? "dark" : "light");
+    setIsDark(nextIsDark);
   }
 
   return (
     <header className="sticky top-0 z-10 border-b-2 border-dashed border-blueprint bg-paper dark:border-paper dark:bg-blueprint">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
+      <nav className="mx-auto flex max-w-6xl items-center justify-end px-6 py-3">
 
         <div className="flex items-center gap-6">
           <ul className="hidden gap-6 font-display text-sm md:flex">
