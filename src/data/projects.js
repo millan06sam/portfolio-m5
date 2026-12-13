@@ -1,5 +1,5 @@
 // Placeholder projects: replace with real ones before submitting.
-// type: "uni" (university) or "home" (personal project)
+// type: "uni" (university) or "personal" (personal project)
 export const projects = [
   {
     id: 1,

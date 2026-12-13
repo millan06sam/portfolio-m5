@@ -6,7 +6,7 @@ export default function ProjectCard({ project }) {
           {project.code} · {project.year}
         </span>
         <span className="border border-blueprint px-2 py-1 uppercase dark:border-paper">
-          {project.type === "uni" ? "Uni" : "Home"}
+          {project.type === "uni" ? "Uni" : "Personal"}
         </span>
       </div>
 
