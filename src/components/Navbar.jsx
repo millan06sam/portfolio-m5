@@ -1,0 +1,46 @@
+import { useState } from "react";
+
+const links = [
+  { href: "#projects", label: "Projects" },
+  { href: "#skills", label: "Skills" },
+  { href: "#contact", label: "Contact" },
+];
+
+export default function Navbar() {
+  const [isDark, setIsDark] = useState(false);
+
+  function toggleTheme() {
+    document.documentElement.classList.toggle("dark");
+    setIsDark(!isDark);
+  }
+
+  return (
+    <header className="sticky top-0 z-10 border-b-2 border-dashed border-blueprint bg-paper dark:border-paper dark:bg-blueprint">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
+
+        <div className="flex items-center gap-6">
+          <ul className="hidden gap-6 font-display text-sm md:flex">
+            {links.map((link) => (
+              <li key={link.href}>
+                <a
+                  href={link.href}
+                  className="hover:text-marker focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:hover:text-marker-light dark:focus-visible:ring-marker-light"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+
+          <button
+            onClick={toggleTheme}
+            aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+            className="size-11 cursor-pointer border-2 border-blueprint font-display hover:bg-blueprint hover:text-paper focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:border-paper dark:hover:bg-paper dark:hover:text-blueprint dark:focus-visible:ring-marker-light"
+          >
+            {isDark ? "☀" : "☾"}
+          </button>
+        </div>
+      </nav>
+    </header>
+  );
+}
