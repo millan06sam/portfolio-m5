@@ -7,15 +7,17 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-paper bg-grid text-blueprint dark:bg-blueprint dark:bg-grid-dark dark:text-paper">
-      <Navbar />
-      <main>
-        <Hero />
-        <Projects />
-        <Skills />
-        <Contact />
-      </main>
-      <Footer />
+    <div className="min-h-screen bg-linear-to-b from-paper to-paper-shade text-blueprint dark:from-blueprint dark:to-blueprint-night dark:text-paper">
+      <div className="min-h-screen bg-grid dark:bg-grid-dark">
+        <Navbar />
+        <main>
+          <Hero />
+          <Projects />
+          <Skills />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
     </div>
   );
 }
