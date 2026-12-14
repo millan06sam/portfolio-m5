@@ -4,7 +4,7 @@ import ProjectCard from "./ProjectCard";
 
 const filters = [
   { value: "all", label: "All" },
-  { value: "uni", label: "Uni" },
+  { value: "uni", label: "University" },
   { value: "personal", label: "Personal" },
 ];
 
@@ -18,10 +18,7 @@ export default function Projects() {
 
   return (
     <section id="projects" className="mx-auto max-w-6xl scroll-mt-20 px-6 py-section">
-      <p className="font-display text-sm text-marker dark:text-marker-light">
-        PROJECTS
-      </p>
-      <h2 className="mt-2 font-display text-3xl font-semibold md:text-4xl">
+      <h2 className="font-display text-3xl font-semibold md:text-4xl">
         My projects
       </h2>
 
@@ -42,7 +39,7 @@ export default function Projects() {
         ))}
       </div>
 
-      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div key={filter} className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
         {visibleProjects.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}

@@ -1,6 +1,6 @@
 export default function ProjectCard({ project }) {
   return (
-    <article className="flex flex-col gap-4 border-2 border-dashed border-blueprint bg-paper p-6 hover:border-solid dark:border-paper dark:bg-blueprint-deep">
+    <article className="flex flex-col motion-safe:animate-fade-up gap-4 border-2 border-dashed border-blueprint bg-paper p-6 hover:border-solid dark:border-paper dark:bg-blueprint-deep">
       <div className="flex items-center justify-between font-display text-xs">
         <span className="text-marker dark:text-marker-light">
           {project.code} · {project.year}
