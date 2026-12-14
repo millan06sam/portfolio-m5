@@ -10,7 +10,8 @@
   --color-blueprint-night: #061f4d;
   --color-marker: #b45309;
   --color-marker-light: #fcd34d;
-
+  
+  --shadow-press: 4px 4px 0 0 var(--color-marker);
   --font-display: "IBM Plex Mono", monospace;
 
   --spacing-section: 5rem;
