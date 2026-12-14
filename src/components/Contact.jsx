@@ -16,7 +16,7 @@ export default function Contact() {
 
         <a
           href="https://github.com/"
-          className="shrink-0 self-start border-2 border-paper px-6 py-3 font-display hover:bg-paper hover:text-blueprint focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker-light md:self-center dark:border-blueprint dark:hover:bg-blueprint dark:hover:text-paper dark:focus-visible:ring-marker"
+          className="shrink-0 self-start border-2 border-paper px-6 py-3 font-display motion-safe:transition hover:shadow-press motion-safe:hover:-translate-1 active:shadow-none motion-safe:active:translate-0 hover:bg-paper hover:text-blueprint focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker-light md:self-center dark:border-blueprint dark:hover:bg-blueprint dark:hover:text-paper dark:shadow-marker dark:focus-visible:ring-marker"
         >
           Visit my GitHub →
         </a>

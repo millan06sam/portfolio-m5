@@ -28,7 +28,7 @@ export default function Projects() {
             key={option.value}
             onClick={() => setFilter(option.value)}
             aria-pressed={filter === option.value}
-            className={`min-h-11 cursor-pointer border-2 border-blueprint px-4 font-display text-sm focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:border-paper dark:focus-visible:ring-marker-light ${
+            className={`min-h-11 cursor-pointer border-2 border-blueprint px-4 font-display text-sm motion-safe:transition hover:shadow-press motion-safe:hover:-translate-1 active:shadow-none motion-safe:active:translate-0 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:border-paper dark:shadow-marker-light dark:focus-visible:ring-marker-light ${
               filter === option.value
                 ? "bg-blueprint text-paper dark:bg-paper dark:text-blueprint"
                 : "border-dashed bg-paper hover:border-solid dark:bg-blueprint-deep"

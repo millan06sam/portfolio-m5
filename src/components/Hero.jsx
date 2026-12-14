@@ -22,13 +22,13 @@ export default function Hero() {
         <div className="flex flex-wrap gap-4 motion-safe:animate-fade-up">
           <a
             href="#projects"
-            className="bg-blueprint px-5 py-3 font-display text-paper hover:bg-blueprint-deep focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:bg-paper dark:text-blueprint dark:hover:bg-marker-light dark:focus-visible:ring-marker-light"
+            className="bg-blueprint px-5 py-3 font-display text-paper motion-safe:transition hover:shadow-press motion-safe:hover:-translate-1 active:shadow-none motion-safe:active:translate-0 hover:bg-blueprint-deep focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:bg-paper dark:text-blueprint dark:hover:bg-paper dark:shadow-marker-light dark:focus-visible:ring-marker-light"
           >
             See projects
           </a>
           <a
             href="https://github.com/"
-            className="border-2 border-dashed border-blueprint px-5 py-3 font-display hover:border-solid focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:border-paper dark:focus-visible:ring-marker-light"
+            className="border-2 border-dashed border-blueprint px-5 py-3 font-display motion-safe:transition hover:shadow-press motion-safe:hover:-translate-1 active:shadow-none motion-safe:active:translate-0 hover:border-solid focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:border-paper dark:shadow-marker-light dark:focus-visible:ring-marker-light"
           >
             GitHub
           </a>

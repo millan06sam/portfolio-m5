@@ -46,9 +46,11 @@ export default function Navbar() {
           <button
             onClick={toggleTheme}
             aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
-            className="size-11 cursor-pointer border-2 border-blueprint font-display hover:bg-blueprint hover:text-paper focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:border-paper dark:hover:bg-paper dark:hover:text-blueprint dark:focus-visible:ring-marker-light"
+            className="size-11 cursor-pointer border-2 border-blueprint font-display motion-safe:transition hover:shadow-press motion-safe:hover:-translate-1 active:shadow-none motion-safe:active:translate-0 hover:bg-blueprint hover:text-paper focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:border-paper dark:hover:bg-paper dark:hover:text-blueprint dark:shadow-marker-light dark:focus-visible:ring-marker-light"
           >
-            {isDark ? "☀" : "☾"}
+            <span className="inline-block motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:rotate-45">
+              {isDark ? "☀" : "☾"}
+            </span>
           </button>
         </div>
       </nav>
