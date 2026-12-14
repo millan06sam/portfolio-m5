@@ -26,9 +26,16 @@ export default function ProjectCard({ project }) {
 
       <a
         href={project.link}
-        className="mt-auto font-display text-sm underline hover:text-marker focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:hover:text-marker-light dark:focus-visible:ring-marker-light"
+        className="group mt-auto font-display text-sm underline hover:text-marker focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-marker dark:hover:text-marker-light dark:focus-visible:ring-marker-light"
       >
-        View plans →<span className="sr-only"> for {project.title}</span>
+        View plans{" "}
+        <span
+          aria-hidden="true"
+          className="inline-block motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
+        >
+          →
+        </span>
+        <span className="sr-only"> for {project.title}</span>
       </a>
     </article>
   );
